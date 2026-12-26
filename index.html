@@ -5,378 +5,278 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sax by mo | Luxury Event & House Saxophonist • Berlin & International</title>
     <meta name="description" content="Sax by mo — Luxury Event & House Saxophonist für Beach Clubs, Rooftops, DJ Collabs, Firmen- & Privatevents in Berlin und weltweit.">
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    colors: {
-                        gold: {
-                            50: '#fbf7ed',
-                            100: '#f5ebd2',
-                            200: '#ead29c',
-                            300: '#deb566',
-                            400: '#d3983d',
-                            500: '#c57f27',
-                            600: '#a6641e',
-                            700: '#824819',
-                            800: '#643618',
-                            900: '#4d2a15',
-                            accent: '#D4AF37', // Luxury Metallic Gold
-                        },
-                        dark: {
-                            bg: '#0A0A0C',
-                            surface: '#121216',
-                            card: '#1A1A22',
-                            border: '#242430',
-                        }
-                    },
                     fontFamily: {
                         sans: ['Inter', 'system-ui', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
                     }
                 }
             }
         }
     </script>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        .glow-gold {
-            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+        body {
+            background-color: #0b0c10;
+            background-image:
+                radial-gradient(circle at 18% 20%, rgba(190, 205, 225, 0.12), transparent 38%),
+                radial-gradient(circle at 82% 25%, rgba(160, 175, 200, 0.10), transparent 42%),
+                radial-gradient(circle at 50% 80%, rgba(200, 210, 230, 0.06), transparent 45%);
+            background-attachment: fixed;
         }
-        .text-gradient-gold {
-            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA771C 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .glass {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
         }
-        .text-gradient-silver {
-            background: linear-gradient(135deg, #FFFFFF 0%, #B0B3B8 50%, #8E9196 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .glass-nav {
+            background: rgba(15, 16, 22, 0.55);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.18);
         }
-        .blur-backdrop {
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
+        .glass-btn-primary {
+            background: rgba(255, 255, 255, 0.92);
+            color: #0b0c10;
+            box-shadow: 0 0 24px rgba(255, 255, 255, 0.25);
+        }
+        .glass-btn-primary:hover {
+            background: #ffffff;
+            box-shadow: 0 0 32px rgba(255, 255, 255, 0.4);
+            transform: translateY(-1px);
+        }
+        .logo-glow {
+            filter: drop-shadow(0 6px 20px rgba(200, 220, 255, 0.18));
         }
     </style>
 </head>
-<body class="bg-dark-bg text-gray-200 antialiased font-sans selection:bg-gold-accent selection:text-black">
+<body class="text-gray-200 antialiased font-sans selection:bg-white/25 selection:text-white">
 
-    <!-- Navigation -->
-    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent blur-backdrop bg-dark-bg/80" id="navbar">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#home" class="flex flex-col">
-                <span class="font-serif italic text-2xl tracking-wide text-white font-semibold">Sax by mo</span>
-                <span class="text-[9px] uppercase tracking-[0.3em] text-gold-accent">Luxury Event & House Saxophone</span>
+    <!-- Floating Glass Navigation -->
+    <header class="fixed top-4 left-0 w-full z-50 px-4">
+        <div class="max-w-6xl mx-auto h-16 px-5 md:px-7 rounded-full glass-nav flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3">
+                <img src="logo.png" alt="Sax by mo" class="h-9 md:h-10 w-auto object-contain logo-glow">
             </a>
 
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex items-center space-x-8 text-sm uppercase tracking-wider font-medium text-gray-400">
-                <a href="#about" class="hover:text-gold-accent transition-colors">Über Mich</a>
-                <a href="#services" class="hover:text-gold-accent transition-colors">Events & Sets</a>
-                <a href="#music" class="hover:text-gold-accent transition-colors">Hörproben</a>
-                <a href="#gallery" class="hover:text-gold-accent transition-colors">Impressionen</a>
-                <a href="#booking" class="px-5 py-2.5 rounded-full bg-gold-accent text-dark-bg font-bold text-xs tracking-widest hover:bg-white transition-all transform hover:-translate-y-0.5 duration-200 shadow-lg shadow-gold-accent/20">Jetzt Anfragen</a>
+            <nav class="hidden md:flex items-center space-x-7 text-xs uppercase tracking-[0.18em] font-medium text-gray-300">
+                <a href="#about" class="hover:text-white transition-colors">Über Mich</a>
+                <a href="#services" class="hover:text-white transition-colors">Events & Sets</a>
+                <a href="#gallery" class="hover:text-white transition-colors">Impressionen</a>
+                <a href="#booking" class="px-5 py-2 rounded-full glass-btn-primary font-semibold tracking-widest transition-all">Jetzt Anfragen</a>
             </nav>
 
-            <!-- Mobile Menu Button -->
             <button class="md:hidden text-white p-2" id="mobile-menu-btn" aria-label="Menü öffnen">
-                <i data-lucide="menu" class="w-6 h-6"></i>
+                <i data-lucide="menu" class="w-5 h-5"></i>
             </button>
         </div>
 
         <!-- Mobile Menu -->
-        <div class="hidden md:hidden fixed inset-0 top-20 bg-dark-bg/95 backdrop-blur-xl z-40 border-t border-dark-border" id="mobile-menu">
-            <div class="flex flex-col space-y-6 p-8 text-center text-lg uppercase tracking-widest">
-                <a href="#about" class="hover:text-gold-accent py-2 transition-colors">Über Mich</a>
-                <a href="#services" class="hover:text-gold-accent py-2 transition-colors">Events & Sets</a>
-                <a href="#music" class="hover:text-gold-accent py-2 transition-colors">Hörproben</a>
-                <a href="#gallery" class="hover:text-gold-accent py-2 transition-colors">Impressionen</a>
-                <a href="#booking" class="mt-4 px-6 py-3 rounded-full bg-gold-accent text-dark-bg font-bold text-sm tracking-widest inline-block mx-auto hover:bg-white transition-colors">Jetzt Anfragen</a>
+        <div class="hidden md:hidden max-w-6xl mx-auto mt-2 rounded-3xl glass-nav p-6 text-center" id="mobile-menu">
+            <div class="flex flex-col space-y-4 text-sm uppercase tracking-widest text-gray-200">
+                <a href="#about" class="hover:text-white py-1">Über Mich</a>
+                <a href="#services" class="hover:text-white py-1">Events & Sets</a>
+                <a href="#gallery" class="hover:text-white py-1">Impressionen</a>
+                <a href="#booking" class="mt-2 px-6 py-3 rounded-full glass-btn-primary font-semibold text-xs tracking-widest inline-block mx-auto">Jetzt Anfragen</a>
             </div>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-        <!-- Background Overlay / Ambient Light -->
-        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-dark-bg/70 to-transparent z-10"></div>
-        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-gold-accent/10 rounded-full blur-[120px]"></div>
-        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gold-accent/5 rounded-full blur-[150px]"></div>
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center relative z-10 w-full">
 
-        <!-- Hero Content / Image Container -->
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center relative z-20 py-12">
-            <!-- Text Content -->
+            <!-- Text & Logo -->
             <div class="md:col-span-7 flex flex-col justify-center text-left space-y-6 order-2 md:order-1">
-                <div class="inline-flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full w-fit">
-                    <span class="w-2 h-2 rounded-full bg-gold-accent animate-pulse"></span>
-                    <span class="text-xs uppercase tracking-widest text-gold-accent font-semibold">Live in Berlin & Worldwide</span>
-                </div>
-                <h1 class="text-5xl md:text-7xl font-serif leading-tight">
-                    <span class="block text-gradient-gold italic font-normal tracking-wide text-4xl md:text-5xl">Sax by mo</span>
-                    <span class="block font-bold mt-2 text-white text-4xl md:text-6xl uppercase tracking-tight">Luxury Event &<br>House Saxophonist</span>
-                </h1>
-                <p class="text-gray-400 text-lg md:text-xl max-w-xl font-light leading-relaxed">
-                    Exklusive Live-Saxophon-Performances für DJ Collabs, Rooftop Sessions, Beach Clubs, High-End Events & Private Celebrations. Von Deep House & Ibiza-Vibes bis hin zu elegantem Lounge-Jazz.
-                </p>
-                
-                <!-- Quick Tags -->
-                <div class="flex flex-wrap gap-3 text-xs uppercase tracking-wider font-medium text-gray-300">
-                    <span class="bg-dark-card border border-dark-border px-3.5 py-1.5 rounded-md flex items-center gap-1.5"><i data-lucide="music-4" class="w-3.5 h-3.5 text-gold-accent"></i> DJ Collabs</span>
-                    <span class="bg-dark-card border border-dark-border px-3.5 py-1.5 rounded-md flex items-center gap-1.5"><i data-lucide="palmtree" class="w-3.5 h-3.5 text-gold-accent"></i> Beach Clubs</span>
-                    <span class="bg-dark-card border border-dark-border px-3.5 py-1.5 rounded-md flex items-center gap-1.5"><i data-lucide="building-2" class="w-3.5 h-3.5 text-gold-accent"></i> Rooftops</span>
-                    <span class="bg-dark-card border border-dark-border px-3.5 py-1.5 rounded-md flex items-center gap-1.5"><i data-lucide="globe" class="w-3.5 h-3.5 text-gold-accent"></i> Berlin & International</span>
+                <div class="inline-flex items-center space-x-2 glass px-4 py-1.5 rounded-full w-fit">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                    <span class="text-[11px] uppercase tracking-[0.22em] text-gray-200 font-medium">Live in Berlin & Worldwide</span>
                 </div>
 
-                <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                    <a href="#booking" class="px-8 py-4 rounded-full bg-gold-accent text-dark-bg font-bold tracking-wider hover:bg-white transition-all transform hover:-translate-y-1 shadow-lg shadow-gold-accent/20 text-center uppercase text-sm">
+                <div>
+                    <img src="logo.png" alt="Sax by mo" class="w-full max-w-[440px] h-auto object-contain logo-glow -ml-2">
+                </div>
+
+                <div class="space-y-2">
+                    <h1 class="text-xl md:text-2xl font-semibold uppercase tracking-[0.14em] text-white">
+                        Luxury Event & House Saxophonist
+                    </h1>
+                    <p class="text-sm md:text-base text-gray-300 tracking-wide font-light">
+                        DJ Collabs  |  Beach Clubs  |  Rooftops  •  Berlin & International
+                    </p>
+                </div>
+
+                <p class="text-gray-400 text-base md:text-lg max-w-xl font-light leading-relaxed">
+                    Exklusive Live-Saxophon-Performances für High-End Events, Ibiza House & Sunset Sessions.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#booking" class="px-8 py-3.5 rounded-full glass-btn-primary font-semibold tracking-widest transition-all text-center uppercase text-xs">
                         Anfrage senden
                     </a>
-                    <a href="#music" class="px-8 py-4 rounded-full border border-white/20 hover:border-gold-accent text-white font-bold tracking-wider hover:bg-white/5 transition-all text-center uppercase text-sm flex items-center justify-center gap-2">
-                        <i data-lucide="play" class="w-4 h-4 text-gold-accent fill-gold-accent"></i> Hörproben abspielen
+                    <a href="#gallery" class="px-8 py-3.5 rounded-full glass hover:bg-white/10 text-white font-medium tracking-widest transition-all text-center uppercase text-xs">
+                        Impressionen
                     </a>
                 </div>
             </div>
 
-            <!-- Artist Image Card -->
+            <!-- Frameless Portrait Image -->
             <div class="md:col-span-5 order-1 md:order-2 flex justify-center">
-                <div class="relative w-full max-w-[380px] aspect-[3/4] rounded-2xl overflow-hidden glow-gold border border-gold-accent/20 group">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent z-10"></div>
-                    <!-- Ersetze 'uploaded_file_67d17a_7.jpg' durch dein Bild -->
-                    <img src="saxbymo.png" alt="Sax by mo playing Saxophone" class="w-full h-full object-cover grayscale contrast-[1.05] group-hover:scale-105 transition-transform duration-700">
-                    <div class="absolute bottom-6 left-6 right-6 z-20 text-center bg-black/40 backdrop-blur-md border border-white/10 p-4 rounded-xl">
-                        <p class="font-serif italic text-2xl text-gradient-gold">Sax by mo</p>
-                        <p class="text-[10px] uppercase tracking-widest text-gray-300 mt-1">Live Artist & Saxophonist</p>
-                    </div>
+                <div class="relative w-full max-w-[400px] aspect-[3/4]">
+                    <img src="saxbymo.png" alt="Sax by mo playing Saxophone"
+                         class="w-full h-full object-cover rounded-3xl grayscale contrast-[1.08] shadow-2xl"
+                         style="-webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%); mask-image: linear-gradient(to bottom, black 78%, transparent 100%);">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Me Section -->
-    <section id="about" class="py-24 bg-dark-surface border-t border-dark-border">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-2 gap-16 items-center">
-                <div class="space-y-6">
-                    <div class="text-gold-accent uppercase tracking-widest text-xs font-semibold flex items-center gap-2">
-                        <span class="w-6 h-[1px] bg-gold-accent"></span> The Artist
+    <!-- About & Stats -->
+    <section id="about" class="py-20">
+        <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-6 items-stretch">
+            <div class="lg:col-span-6 glass rounded-3xl p-8 md:p-10 flex flex-col justify-center space-y-4">
+                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Über Mich</span>
+                <h2 class="text-2xl md:text-3xl font-semibold text-white leading-snug">
+                    Der Sound, der dein Event unvergesslich macht.
+                </h2>
+                <p class="text-gray-300 font-light leading-relaxed text-sm md:text-base">
+                    Als Live-Saxophonist verbinde ich die Energie von elektronischen Club-Beats mit der Eleganz des Saxophons. Ob treibende House-Sets im Beach Club, entspannte Sunset-Lounge-Vibes auf Rooftops oder glamouröse Luxury Events – live im Dialog mit dem DJ oder als Solo-Act.
+                </p>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
+                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                        <i data-lucide="mic" class="w-5 h-5"></i>
                     </div>
-                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-white leading-tight">
-                        Der Sound, der dein Event unvergesslich macht.
-                    </h2>
-                    <p class="text-gray-400 font-light leading-relaxed">
-                        Hi, ich bin Mo. Als Live-Saxophonist verbinde ich die Energie von elektronischen Club-Beats mit der Seele und Eleganz des Saxophons. Ob treibende House-Sets im Beach Club, entspannte Sunset-Lounge-Vibes auf Rooftops oder glamouröse Luxury Events: Ich spiele live im Dialog mit dem DJ oder als kraftvoller Solo-Act.
-                    </p>
-                    <p class="text-gray-400 font-light leading-relaxed">
-                        Mein Fokus liegt auf einer nahtlosen Fusion aus handgemachter Live-Performance und modernem Club-Sound. Flexibel, nah am Publikum, stilvoll und mit dem Gespür für den perfekten Moment.
-                    </p>
-                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10">
-                        <div>
-                            <p class="text-3xl font-serif text-gold-accent font-bold">100+</p>
-                            <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Gespielte Gigs</p>
-                        </div>
-                        <div>
-                            <p class="text-3xl font-serif text-gold-accent font-bold">100%</p>
-                            <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Live & Improvisation</p>
-                        </div>
-                        <div>
-                            <p class="text-3xl font-serif text-gold-accent font-bold">DE & INT</p>
-                            <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Berlin & Weltweit</p>
-                        </div>
-                    </div>
+                    <p class="text-2xl font-semibold text-white">100+</p>
+                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Gespielte Gigs</p>
                 </div>
-                
-                <!-- Highlights Cards -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <div class="p-6 rounded-xl bg-dark-card border border-dark-border hover:border-gold-accent/30 transition-all duration-300">
-                        <div class="w-10 h-10 rounded-lg bg-gold-accent/10 flex items-center justify-center text-gold-accent mb-4">
-                            <i data-lucide="disc"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-white mb-2">DJ Collabs & Clubs</h3>
-                        <p class="text-sm text-gray-400 font-light">Improvisation zu House, Deep House, Afro House & Ibiza Classics. Perfektes Zusammenspiel mit jedem Line-up.</p>
+
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
+                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                        <i data-lucide="music" class="w-5 h-5"></i>
                     </div>
-                    <div class="p-6 rounded-xl bg-dark-card border border-dark-border hover:border-gold-accent/30 transition-all duration-300">
-                        <div class="w-10 h-10 rounded-lg bg-gold-accent/10 flex items-center justify-center text-gold-accent mb-4">
-                            <i data-lucide="sunset"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-white mb-2">Beach Clubs & Rooftops</h3>
-                        <p class="text-sm text-gray-400 font-light">Sonnendurchflutete Open-Air-Sets und Sundowner-Atmosphäre – von entspannt bis energetisch.</p>
+                    <p class="text-2xl font-semibold text-white">100%</p>
+                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Live & Impro</p>
+                </div>
+
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
+                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                        <i data-lucide="globe" class="w-5 h-5"></i>
                     </div>
-                    <div class="p-6 rounded-xl bg-dark-card border border-dark-border hover:border-gold-accent/30 transition-all duration-300">
-                        <div class="w-10 h-10 rounded-lg bg-gold-accent/10 flex items-center justify-center text-gold-accent mb-4">
-                            <i data-lucide="gem"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-white mb-2">Corporate & Luxury</h3>
-                        <p class="text-sm text-gray-400 font-light">Gala, Produkt-Launches, High-End Messen & Firmenfeiern, die musikalisch herausstechen.</p>
-                    </div>
-                    <div class="p-6 rounded-xl bg-dark-card border border-dark-border hover:border-gold-accent/30 transition-all duration-300">
-                        <div class="w-10 h-10 rounded-lg bg-gold-accent/10 flex items-center justify-center text-gold-accent mb-4">
-                            <i data-lucide="heart"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-white mb-2">Private & Weddings</h3>
-                        <p class="text-sm text-gray-400 font-light">Exklusiver Sektempfang, Dinner-Lounge oder Party-Highlight zu späterer Stunde.</p>
-                    </div>
+                    <p class="text-2xl font-semibold text-white">DE & INT</p>
+                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Berlin & Weltweit</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Audio Player / Music Section -->
-    <section id="music" class="py-24 bg-dark-bg">
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="text-center space-y-4 mb-16">
-                <div class="text-gold-accent uppercase tracking-widest text-xs font-semibold">Listen to the Sound</div>
-                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white">Hörproben & Vibes</h2>
-                <p class="text-gray-400 max-w-lg mx-auto font-light">Klicke auf die Tracks, um einen ersten Eindruck von meinen Live-Sets zu bekommen.</p>
+    <!-- Services -->
+    <section id="services" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Events & Sets</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-white">Passend zu jedem Anlass</h2>
             </div>
 
-            <!-- Custom Audio Players -->
-            <div class="space-y-4">
-                <!-- Track 1 -->
-                <div class="bg-dark-surface border border-dark-border p-5 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4 hover:border-gold-accent/40 transition-all">
-                    <div class="flex items-center gap-4 w-full sm:w-auto">
-                        <button class="play-btn w-12 h-12 rounded-full bg-gold-accent text-dark-bg flex items-center justify-center hover:scale-105 transition-transform" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
-                            <i data-lucide="play" class="w-5 h-5 fill-dark-bg ml-0.5"></i>
-                        </button>
-                        <div>
-                            <h4 class="font-semibold text-white">House & Sax Live Jam</h4>
-                            <p class="text-xs text-gray-500 uppercase tracking-wider">Deep House • Ibiza Vibe • Live Recording</p>
-                        </div>
-                    </div>
-                    <div class="text-xs text-gray-400 font-mono hidden sm:block">03:42</div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
+                    <i data-lucide="disc" class="w-6 h-6 text-white mb-4"></i>
+                    <h3 class="text-lg font-semibold text-white mb-2">DJ Collabs & Clubs</h3>
+                    <p class="text-sm text-gray-400 font-light leading-relaxed">Improvisation zu House, Deep House, Afro House & Ibiza Classics.</p>
                 </div>
-
-                <!-- Track 2 -->
-                <div class="bg-dark-surface border border-dark-border p-5 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4 hover:border-gold-accent/40 transition-all">
-                    <div class="flex items-center gap-4 w-full sm:w-auto">
-                        <button class="play-btn w-12 h-12 rounded-full bg-gold-accent text-dark-bg flex items-center justify-center hover:scale-105 transition-transform" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">
-                            <i data-lucide="play" class="w-5 h-5 fill-dark-bg ml-0.5"></i>
-                        </button>
-                        <div>
-                            <h4 class="font-semibold text-white">Sunset Rooftop Session</h4>
-                            <p class="text-xs text-gray-500 uppercase tracking-wider">Chill & Organic House • Sunset Lounge</p>
-                        </div>
-                    </div>
-                    <div class="text-xs text-gray-400 font-mono hidden sm:block">04:15</div>
+                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
+                    <i data-lucide="sunset" class="w-6 h-6 text-white mb-4"></i>
+                    <h3 class="text-lg font-semibold text-white mb-2">Beach Clubs & Rooftops</h3>
+                    <p class="text-sm text-gray-400 font-light leading-relaxed">Open-Air-Sets und elegante Sundowner-Atmosphäre.</p>
                 </div>
-
-                <!-- Track 3 -->
-                <div class="bg-dark-surface border border-dark-border p-5 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4 hover:border-gold-accent/40 transition-all">
-                    <div class="flex items-center gap-4 w-full sm:w-auto">
-                        <button class="play-btn w-12 h-12 rounded-full bg-gold-accent text-dark-bg flex items-center justify-center hover:scale-105 transition-transform" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3">
-                            <i data-lucide="play" class="w-5 h-5 fill-dark-bg ml-0.5"></i>
-                        </button>
-                        <div>
-                            <h4 class="font-semibold text-white">Luxury Club Set (Live Cut)</h4>
-                            <p class="text-xs text-gray-500 uppercase tracking-wider">Tech House • High Energy DJ Collab</p>
-                        </div>
-                    </div>
-                    <div class="text-xs text-gray-400 font-mono hidden sm:block">02:58</div>
+                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
+                    <i data-lucide="gem" class="w-6 h-6 text-white mb-4"></i>
+                    <h3 class="text-lg font-semibold text-white mb-2">Corporate & Luxury</h3>
+                    <p class="text-sm text-gray-400 font-light leading-relaxed">Galas, Produkt-Launches, High-End Messen & Firmenfeiern.</p>
                 </div>
-            </div>
-
-            <!-- Global Audio Player (Hidden by default, shown when playing) -->
-            <div id="audio-bar" class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-lg bg-dark-surface/95 blur-backdrop border border-gold-accent/30 rounded-2xl p-4 shadow-2xl z-50 hidden transition-all duration-300">
-                <audio id="global-audio" src=""></audio>
-                <div class="flex items-center justify-between gap-4">
-                    <button id="bar-play-btn" class="w-10 h-10 rounded-full bg-gold-accent text-dark-bg flex items-center justify-center">
-                        <i data-lucide="pause" class="w-4 h-4 fill-dark-bg"></i>
-                    </button>
-                    <div class="flex-1 min-w-0">
-                        <p id="bar-title" class="text-sm font-semibold text-white truncate">House & Sax Live Jam</p>
-                        <div class="w-full bg-white/10 h-1 rounded-full mt-1.5 overflow-hidden">
-                            <div id="bar-progress" class="bg-gold-accent h-full w-0 transition-all duration-100"></div>
-                        </div>
-                    </div>
-                    <button id="bar-close" class="text-gray-400 hover:text-white p-1">
-                        <i data-lucide="x" class="w-4 h-4"></i>
-                    </button>
+                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
+                    <i data-lucide="heart" class="w-6 h-6 text-white mb-4"></i>
+                    <h3 class="text-lg font-semibold text-white mb-2">Private & Weddings</h3>
+                    <p class="text-sm text-gray-400 font-light leading-relaxed">Sektempfang, Dinner-Lounge oder Party-Highlight am Abend.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Gallery / Impressionen -->
-    <section id="gallery" class="py-24 bg-dark-surface border-t border-b border-dark-border">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center space-y-4 mb-16">
-                <div class="text-gold-accent uppercase tracking-widest text-xs font-semibold">Gallery</div>
-                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white">Impressionen & Momente</h2>
-                <p class="text-gray-400 max-w-lg mx-auto font-light">Eindrücke von Gigs, Rooftops und exklusiven Events.</p>
+    <section id="gallery" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Gallery</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-white">Impressionen</h2>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-                <div class="relative group overflow-hidden rounded-xl aspect-[4/5] bg-dark-card border border-dark-border">
-                    <img src="saxbymo.png" alt="Performance Live" class="w-full h-full object-cover grayscale contrast-125 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                        <div>
-                            <p class="text-gold-accent text-xs uppercase tracking-widest font-semibold">Live in Action</p>
-                            <p class="text-white font-semibold text-lg">Berlin Sunset Session</p>
-                        </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="rounded-3xl overflow-hidden aspect-[4/5]">
+                    <img src="saxbymo.png" alt="Live Performance" class="w-full h-full object-cover grayscale contrast-110 hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center">
+                    <div class="space-y-3">
+                        <i data-lucide="instagram" class="w-8 h-8 text-white mx-auto"></i>
+                        <p class="text-white font-semibold text-lg">Mehr auf Instagram</p>
+                        <p class="text-xs text-gray-400 tracking-wider">@sax_by_mo</p>
+                        <a href="https://instagram.com" target="_blank" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:bg-white/15 text-xs uppercase tracking-widest text-white transition-all">Folgen</a>
                     </div>
                 </div>
-                <!-- Platzhalter für weitere Event-Bilder -->
-                <div class="relative group overflow-hidden rounded-xl aspect-[4/5] bg-dark-card border border-dark-border flex items-center justify-center">
-                    <div class="absolute inset-0 bg-gradient-to-b from-dark-card to-dark-bg/40 opacity-70"></div>
-                    <div class="z-10 text-center p-6 space-y-2">
-                        <i data-lucide="instagram" class="w-8 h-8 text-gold-accent mx-auto mb-2"></i>
-                        <p class="text-white font-semibold">Mehr auf Instagram</p>
-                        <p class="text-xs text-gray-400">@sax_by_mo</p>
-                        <a href="https://instagram.com" target="_blank" class="inline-block mt-3 px-4 py-1.5 rounded-full border border-gold-accent/50 text-xs text-gold-accent hover:bg-gold-accent hover:text-dark-bg transition-colors uppercase tracking-wider">Folgen</a>
-                    </div>
-                </div>
-                <div class="relative group overflow-hidden rounded-xl aspect-[4/5] bg-dark-card border border-dark-border flex items-center justify-center">
-                    <div class="absolute inset-0 bg-gradient-to-b from-dark-card to-dark-bg/40 opacity-70"></div>
-                    <div class="z-10 text-center p-6 space-y-2">
-                        <i data-lucide="music" class="w-8 h-8 text-gold-accent mx-auto mb-2"></i>
-                        <p class="text-white font-semibold">DJ Collab & Rooftops</p>
-                        <p class="text-xs text-gray-400">Internationale Shows</p>
-                        <a href="#booking" class="inline-block mt-3 px-4 py-1.5 rounded-full border border-gold-accent/50 text-xs text-gold-accent hover:bg-gold-accent hover:text-dark-bg transition-colors uppercase tracking-wider">Anfragen</a>
+                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center">
+                    <div class="space-y-3">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-white mx-auto"></i>
+                        <p class="text-white font-semibold text-lg">DJ Collabs & Events</p>
+                        <p class="text-xs text-gray-400 tracking-wider">Berlin & International</p>
+                        <a href="#booking" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:bg-white/15 text-xs uppercase tracking-widest text-white transition-all">Anfragen</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Booking / Kontakt -->
-    <section id="booking" class="py-24 bg-dark-bg relative overflow-hidden">
-        <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold-accent/5 rounded-full blur-[120px]"></div>
-        
-        <div class="max-w-3xl mx-auto px-6 relative z-10">
-            <div class="text-center space-y-4 mb-12">
-                <div class="text-gold-accent uppercase tracking-widest text-xs font-semibold">Booking & Kontakt</div>
-                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white">Lass uns dein Event planen</h2>
-                <p class="text-gray-400 font-light">Unverbindliche Anfrage für Bookings, Gigs, DJ Collabs oder private Anlässe.</p>
+    <!-- Booking -->
+    <section id="booking" class="py-20">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-10">
+                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Booking & Kontakt</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-white">Lass uns dein Event planen</h2>
+                <p class="text-gray-400 font-light text-sm md:text-base">Unverbindliche Anfrage für Bookings, DJ Collabs oder private Anlässe.</p>
             </div>
 
-            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="bg-dark-surface border border-dark-border p-8 md:p-10 rounded-2xl space-y-6 glow-gold">
-                <div class="grid md:grid-cols-2 gap-6">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="glass rounded-3xl p-8 md:p-10 space-y-5">
+                <div class="grid md:grid-cols-2 gap-5">
                     <div>
-                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Dein Name *</label>
-                        <input type="text" name="name" required class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors" placeholder="z.B. Max Mustermann">
+                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Dein Name *</label>
+                        <input type="text" name="name" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="Max Mustermann">
                     </div>
                     <div>
-                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">E-Mail-Adresse *</label>
-                        <input type="email" name="email" required class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors" placeholder="name@beispiel.de">
+                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">E-Mail *</label>
+                        <input type="email" name="email" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="name@beispiel.de">
                     </div>
                 </div>
 
-                <div class="grid md:grid-cols-2 gap-6">
+                <div class="grid md:grid-cols-2 gap-5">
                     <div>
-                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Event-Datum (geplant)</label>
-                        <input type="date" name="date" class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors">
+                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Event-Datum</label>
+                        <input type="date" name="date" class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors">
                     </div>
                     <div>
-                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Event-Art *</label>
-                        <select name="event_type" required class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors">
+                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Event-Art *</label>
+                        <select name="event_type" required class="w-full bg-[#13151c] border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors">
                             <option value="" disabled selected>Bitte wählen...</option>
-                            <option value="Club / DJ Collab">DJ Collab / Club</option>
+                            <option value="DJ Collab / Club">DJ Collab / Club</option>
                             <option value="Beach Club / Rooftop">Beach Club / Rooftop</option>
                             <option value="Corporate / Luxury Event">Corporate / Luxury Event</option>
                             <option value="Hochzeit / Private Feier">Hochzeit / Private Feier</option>
@@ -386,175 +286,40 @@
                 </div>
 
                 <div>
-                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Veranstaltungsort / Stadt</label>
-                    <input type="text" name="location" class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors" placeholder="z.B. Berlin, Mallorca, etc.">
+                    <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Nachricht / Details *</label>
+                    <textarea name="message" rows="4" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="Ort, Uhrzeit, Musikwünsche..."></textarea>
                 </div>
 
-                <div>
-                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Nachricht / Details</label>
-                    <textarea name="message" rows="4" required class="w-full bg-dark-bg border border-dark-border focus:border-gold-accent rounded-lg px-4 py-3 text-white outline-none transition-colors" placeholder="Erzähl mir ein bisschen von deinem Event (Uhrzeit, Musikwünsche, etc.)..."></textarea>
-                </div>
-
-                <button type="submit" class="w-full py-4 rounded-xl bg-gold-accent hover:bg-white text-dark-bg font-bold uppercase tracking-widest text-sm transition-all transform hover:-translate-y-0.5 duration-200 shadow-lg shadow-gold-accent/20">
-                    Anfrage Senden
+                <button type="submit" class="w-full py-4 rounded-full glass-btn-primary font-semibold uppercase tracking-widest text-xs transition-all">
+                    Anfrage senden
                 </button>
-                <p class="text-center text-xs text-gray-500">Oder direkt per DM auf Instagram: <a href="https://instagram.com" class="text-gold-accent underline">@sax_by_mo</a></p>
             </form>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-dark-surface border-t border-dark-border py-12">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="text-center md:text-left">
-                <p class="font-serif italic text-xl text-white">Sax by mo</p>
-                <p class="text-xs text-gray-500 tracking-wider mt-1 uppercase">Luxury Event & House Saxophonist • Berlin & International</p>
+    <footer class="py-12 px-6 border-t border-white/10 mt-10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <img src="logo.png" alt="Sax by mo" class="h-10 w-auto object-contain logo-glow">
+            <div class="flex space-x-6 text-xs uppercase tracking-widest text-gray-400">
+                <a href="#about" class="hover:text-white transition-colors">Über Mich</a>
+                <a href="#services" class="hover:text-white transition-colors">Events</a>
+                <a href="#gallery" class="hover:text-white transition-colors">Impressionen</a>
+                <a href="#booking" class="hover:text-white transition-colors">Booking</a>
             </div>
-            
-            <div class="flex space-x-6 text-gray-400 text-sm">
-                <a href="#about" class="hover:text-gold-accent transition-colors">Über Mich</a>
-                <a href="#services" class="hover:text-gold-accent transition-colors">Events</a>
-                <a href="#music" class="hover:text-gold-accent transition-colors">Hörproben</a>
-                <a href="#booking" class="hover:text-gold-accent transition-colors">Booking</a>
-            </div>
-
-            <div class="flex space-x-4">
-                <a href="#" class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-gold-accent text-gray-400 hover:text-gold-accent transition-all">
-                    <i data-lucide="instagram" class="w-4 h-4"></i>
-                </a>
-                <a href="mailto:booking@saxbymo.com" class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-gold-accent text-gray-400 hover:text-gold-accent transition-all">
-                    <i data-lucide="mail" class="w-4 h-4"></i>
-                </a>
-            </div>
-        </div>
-        <div class="max-w-7xl mx-auto px-6 mt-8 pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between text-xs text-gray-500 gap-4">
-            <p>© 2026 Sax by mo. All rights reserved.</p>
-            <div class="space-x-4">
-                <a href="#" class="hover:text-gray-300">Impressum</a>
-                <a href="#" class="hover:text-gray-300">Datenschutz</a>
-            </div>
+            <p class="text-xs text-gray-500">© 2026 • Berlin & International</p>
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script>
-        // Initialize Lucide icons
         lucide.createIcons();
-
-        // Mobile Menu Toggle
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => {
+        menuBtn?.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
-            const icon = menuBtn.querySelector('i');
-            if (mobileMenu.classList.contains('hidden')) {
-                menuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
-            } else {
-                menuBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
-            }
-            lucide.createIcons();
         });
-
-        // Close mobile menu on link click
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                menuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
-                lucide.createIcons();
-            });
-        });
-
-        // Navbar blur on scroll
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 20) {
-                navbar.classList.add('bg-dark-bg/90', 'border-dark-border');
-            } else {
-                navbar.classList.remove('bg-dark-bg/90', 'border-dark-border');
-            }
-        });
-
-        // Audio Player Logic
-        const playButtons = document.querySelectorAll('.play-btn');
-        const audioBar = document.getElementById('audio-bar');
-        const globalAudio = document.getElementById('global-audio');
-        const barPlayBtn = document.getElementById('bar-play-btn');
-        const barTitle = document.getElementById('bar-title');
-        const barProgress = document.getElementById('bar-progress');
-        const barClose = document.getElementById('bar-close');
-
-        let currentActiveBtn = null;
-
-        playButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                const src = btn.getAttribute('data-src');
-                const title = btn.closest('div').querySelector('h4').innerText;
-
-                if (globalAudio.src === src) {
-                    if (globalAudio.paused) {
-                        globalAudio.play();
-                        updateBtnIcon(btn, true);
-                        updateBarPlayIcon(true);
-                    } else {
-                        globalAudio.pause();
-                        updateBtnIcon(btn, false);
-                        updateBarPlayIcon(false);
-                    }
-                } else {
-                    if (currentActiveBtn) updateBtnIcon(currentActiveBtn, false);
-                    globalAudio.src = src;
-                    globalAudio.play();
-                    barTitle.innerText = title;
-                    audioBar.classList.remove('hidden');
-                    currentActiveBtn = btn;
-                    updateBtnIcon(btn, true);
-                    updateBarPlayIcon(true);
-                }
-            });
-        });
-
-        function updateBtnIcon(btn, isPlaying) {
-            btn.innerHTML = isPlaying 
-                ? '<i data-lucide="pause" class="w-5 h-5 fill-dark-bg"></i>' 
-                : '<i data-lucide="play" class="w-5 h-5 fill-dark-bg ml-0.5"></i>';
-            lucide.createIcons();
-        }
-
-        function updateBarPlayIcon(isPlaying) {
-            barPlayBtn.innerHTML = isPlaying 
-                ? '<i data-lucide="pause" class="w-4 h-4 fill-dark-bg"></i>' 
-                : '<i data-lucide="play" class="w-4 h-4 fill-dark-bg ml-0.5"></i>';
-            lucide.createIcons();
-        }
-
-        barPlayBtn.addEventListener('click', () => {
-            if (globalAudio.paused) {
-                globalAudio.play();
-                updateBarPlayIcon(true);
-                if (currentActiveBtn) updateBtnIcon(currentActiveBtn, true);
-            } else {
-                globalAudio.pause();
-                updateBarPlayIcon(false);
-                if (currentActiveBtn) updateBtnIcon(currentActiveBtn, false);
-            }
-        });
-
-        globalAudio.addEventListener('timeupdate', () => {
-            const percent = (globalAudio.currentTime / globalAudio.duration) * 100;
-            barProgress.style.width = `${percent}%`;
-        });
-
-        globalAudio.addEventListener('ended', () => {
-            updateBarPlayIcon(false);
-            if (currentActiveBtn) updateBtnIcon(currentActiveBtn, false);
-            barProgress.style.width = '0%';
-        });
-
-        barClose.addEventListener('click', () => {
-            globalAudio.pause();
-            audioBar.classList.add('hidden');
-            if (currentActiveBtn) updateBtnIcon(currentActiveBtn, false);
-            currentActiveBtn = null;
+        mobileMenu?.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
         });
     </script>
 </body>
