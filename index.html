@@ -12,6 +12,14 @@
                 extend: {
                     fontFamily: {
                         sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        emeraldDeep: '#051410',
+                        gold: {
+                            light: '#f3e5ab',
+                            DEFAULT: '#d4af37',
+                            dark: '#aa8222',
+                        }
                     }
                 }
             }
@@ -23,39 +31,59 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         body {
-            background-color: #0b0c10;
+            background-color: #04120e;
             background-image:
-                radial-gradient(circle at 18% 40%, rgba(190, 205, 225, 0.10), transparent 38%),
-                radial-gradient(circle at 82% 55%, rgba(160, 175, 200, 0.08), transparent 42%),
-                radial-gradient(circle at 50% 85%, rgba(200, 210, 230, 0.06), transparent 45%);
+                radial-gradient(circle at 15% 30%, rgba(16, 68, 52, 0.45), transparent 42%),
+                radial-gradient(circle at 85% 60%, rgba(212, 175, 55, 0.10), transparent 40%),
+                radial-gradient(circle at 50% 90%, rgba(12, 52, 40, 0.55), transparent 48%);
             background-attachment: fixed;
+            overflow-x: hidden;
         }
+
+        /* Subtle Luxury Palm Leaf Silhouette Backdrop */
+        .palm-bg {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.09;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none'%3E%3Cg stroke='%23d4af37' stroke-width='1.2' opacity='0.75'%3E%3Cpath d='M-40 780 C 120 560, 260 390, 420 120'/%3E%3Cpath d='M120 560 C 40 500, -10 470, -60 450'/%3E%3Cpath d='M165 495 C 70 430, 10 385, -50 360'/%3E%3Cpath d='M215 425 C 120 350, 50 300, -20 270'/%3E%3Cpath d='M265 355 C 175 275, 110 220, 40 185'/%3E%3Cpath d='M315 280 C 235 200, 175 140, 120 105'/%3E%3Cpath d='M365 205 C 300 130, 250 75, 200 40'/%3E%3Cpath d='M120 560 C 190 540, 260 535, 340 540'/%3E%3Cpath d='M165 495 C 240 475, 315 470, 395 480'/%3E%3Cpath d='M215 425 C 295 405, 370 405, 450 420'/%3E%3Cpath d='M265 355 C 345 340, 420 340, 495 360'/%3E%3Cpath d='M315 280 C 390 270, 460 275, 530 295'/%3E%3Cpath d='M365 205 C 430 198, 490 205, 545 225'/%3E%3C/g%3E%3Cg stroke='%23d4af37' stroke-width='1.1' opacity='0.6' transform='translate(800, 800) rotate(180)'%3E%3Cpath d='M-40 780 C 120 560, 260 390, 420 120'/%3E%3Cpath d='M120 560 C 40 500, -10 470, -60 450'/%3E%3Cpath d='M165 495 C 70 430, 10 385, -50 360'/%3E%3Cpath d='M215 425 C 120 350, 50 300, -20 270'/%3E%3Cpath d='M265 355 C 175 275, 110 220, 40 185'/%3E%3Cpath d='M315 280 C 235 200, 175 140, 120 105'/%3E%3Cpath d='M120 560 C 190 540, 260 535, 340 540'/%3E%3Cpath d='M165 495 C 240 475, 315 470, 395 480'/%3E%3Cpath d='M215 425 C 295 405, 370 405, 450 420'/%3E%3Cpath d='M265 355 C 345 340, 420 340, 495 360'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Emerald & Gold Luxury Glass */
         .glass {
-            background: rgba(255, 255, 255, 0.04);
+            background: rgba(6, 28, 22, 0.52);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(243, 229, 171, 0.12);
         }
         .glass-nav {
-            background: rgba(15, 16, 22, 0.50);
+            background: rgba(4, 20, 15, 0.65);
             backdrop-filter: blur(22px);
             -webkit-backdrop-filter: blur(22px);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(212, 175, 55, 0.26);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(243, 229, 171, 0.18);
         }
         .glass-btn-primary {
-            background: rgba(255, 255, 255, 0.92);
-            color: #0b0c10;
-            box-shadow: 0 0 24px rgba(255, 255, 255, 0.25);
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 55%, #b58d24 100%);
+            color: #04120e;
+            box-shadow: 0 0 24px rgba(212, 175, 55, 0.28);
         }
         .glass-btn-primary:hover {
-            background: #ffffff;
-            box-shadow: 0 0 32px rgba(255, 255, 255, 0.4);
+            background: linear-gradient(135deg, #fff4c8 0%, #e1bd4a 55%, #c59b2c 100%);
+            box-shadow: 0 0 34px rgba(212, 175, 55, 0.45);
             transform: translateY(-1px);
         }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f7ebc0 0%, #d4af37 55%, #b88e25 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
         .logo-glow {
-            filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.55));
+            filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 18px rgba(212, 175, 55, 0.15));
         }
 
         /* Clean, modern entrance animations */
@@ -73,12 +101,12 @@
             0% {
                 opacity: 0;
                 transform: translateY(18px) scale(0.96);
-                filter: blur(8px) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.55));
+                filter: blur(8px) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.6));
             }
             100% {
                 opacity: 1;
                 transform: translateY(0) scale(1);
-                filter: blur(0) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.55));
+                filter: blur(0) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 18px rgba(212, 175, 55, 0.15));
             }
         }
         .animate-fade-up {
@@ -105,7 +133,10 @@
         }
     </style>
 </head>
-<body class="text-gray-200 antialiased font-sans selection:bg-white/25 selection:text-white">
+<body class="text-[#e8e3d5] antialiased font-sans selection:bg-[#d4af37]/30 selection:text-[#f3e5ab]">
+
+    <!-- Subtle Golden Palm Leaf Background -->
+    <div class="palm-bg"></div>
 
     <!-- Floating Glass Navigation -->
     <header class="fixed top-4 left-0 w-full z-50 px-4">
@@ -114,173 +145,174 @@
                 <img src="logo.png" alt="Sax by mo" class="h-9 md:h-10 w-auto object-contain logo-glow">
             </a>
 
-            <nav class="hidden md:flex items-center space-x-7 text-xs uppercase tracking-[0.18em] font-medium text-gray-200">
-                <a href="#about" class="hover:text-white transition-colors">About</a>
-                <a href="#services" class="hover:text-white transition-colors">Events & Sets</a>
-                <a href="#gallery" class="hover:text-white transition-colors">Gallery</a>
+            <nav class="hidden md:flex items-center space-x-7 text-xs uppercase tracking-[0.18em] font-medium text-[#d8d1bc]">
+                <a href="#about" class="hover:text-[#f3e5ab] transition-colors">About</a>
+                <a href="#services" class="hover:text-[#f3e5ab] transition-colors">Events & Sets</a>
+                <a href="#gallery" class="hover:text-[#f3e5ab] transition-colors">Gallery</a>
                 <a href="#booking" class="px-5 py-2 rounded-full glass-btn-primary font-semibold tracking-widest transition-all">Book Now</a>
             </nav>
 
-            <button class="md:hidden text-white p-2" id="mobile-menu-btn" aria-label="Open menu">
+            <button class="md:hidden text-[#f3e5ab] p-2" id="mobile-menu-btn" aria-label="Open menu">
                 <i data-lucide="menu" class="w-5 h-5"></i>
             </button>
         </div>
 
         <!-- Mobile Menu -->
         <div class="hidden md:hidden max-w-6xl mx-auto mt-2 rounded-3xl glass-nav p-6 text-center" id="mobile-menu">
-            <div class="flex flex-col space-y-4 text-sm uppercase tracking-widest text-gray-200">
-                <a href="#about" class="hover:text-white py-1">About</a>
-                <a href="#services" class="hover:text-white py-1">Events & Sets</a>
-                <a href="#gallery" class="hover:text-white py-1">Gallery</a>
+            <div class="flex flex-col space-y-4 text-sm uppercase tracking-widest text-[#e8e3d5]">
+                <a href="#about" class="hover:text-[#f3e5ab] py-1">About</a>
+                <a href="#services" class="hover:text-[#f3e5ab] py-1">Events & Sets</a>
+                <a href="#gallery" class="hover:text-[#f3e5ab] py-1">Gallery</a>
                 <a href="#booking" class="mt-2 px-6 py-3 rounded-full glass-btn-primary font-semibold text-xs tracking-widest inline-block mx-auto">Book Now</a>
             </div>
         </div>
     </header>
 
     <!-- Fullscreen Hero Section -->
-    <section id="home" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden">
+    <section id="home" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden z-10">
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
             <img src="saxbymowebsite.png" alt="Sax by mo playing Saxophone"
                  class="w-full h-full object-cover object-top grayscale contrast-[1.08]">
-            <!-- Elegant Dark Gradient Overlays for Readability & Smooth Transition -->
-            <div class="absolute inset-0 bg-gradient-to-b from-[#0b0c10]/55 via-[#0b0c10]/40 to-[#0b0c10]"></div>
-            <div class="absolute inset-0 bg-gradient-to-r from-[#0b0c10]/70 via-[#0b0c10]/30 to-[#0b0c10]/50"></div>
+            <!-- Deep Emerald & Gold Gradient Overlays for Luxury Readability -->
+            <div class="absolute inset-0 bg-gradient-to-b from-[#04120e]/65 via-[#061c16]/50 to-[#04120e]"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-[#04120e]/75 via-[#051a14]/35 to-[#04120e]/60"></div>
         </div>
 
         <!-- Hero Content -->
         <div class="relative z-10 max-w-5xl mx-auto px-6 pt-28 pb-16 flex flex-col items-center text-center space-y-6">
             <div class="inline-flex items-center space-x-2 glass px-4 py-1.5 rounded-full animate-fade-up delay-100">
-                <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
-                <span class="text-[11px] uppercase tracking-[0.22em] text-gray-100 font-medium">Live in Berlin & Worldwide</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-[#d4af37] animate-pulse"></span>
+                <span class="text-[11px] uppercase tracking-[0.22em] text-[#f3e5ab] font-medium">Live in Berlin & Worldwide</span>
             </div>
 
             <img src="logo.png" alt="Sax by mo" class="w-full max-w-[460px] h-auto object-contain animate-logo delay-250">
 
             <div class="space-y-2 max-w-2xl animate-fade-up delay-450">
-                <h1 class="text-xl md:text-3xl font-semibold uppercase tracking-[0.16em] text-white drop-shadow">
+                <h1 class="text-xl md:text-3xl font-semibold uppercase tracking-[0.16em] text-gold-gradient drop-shadow">
                     Luxury Event & House Saxophonist
                 </h1>
-                <p class="text-sm md:text-base text-gray-200 tracking-wide font-light">
-                    DJ Collabs  |  Beach Clubs  |  Rooftops
+                <p class="text-sm md:text-base text-[#e8e3d5] tracking-wide font-light">
+                    DJ Collabs  |  Beach Clubs  |  Rooftops<br>
+                    Berlin  <span class="text-[#d4af37]">•</span>  International
                 </p>
             </div>
 
-            <p class="text-gray-300 text-base md:text-lg max-w-xl font-light leading-relaxed animate-fade-up delay-600">
+            <p class="text-[#c9c3b2] text-base md:text-lg max-w-xl font-light leading-relaxed animate-fade-up delay-600">
                 Exclusive live saxophone performances for high-end events, Ibiza house & sunset sessions.
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4 pt-3 animate-fade-up delay-750">
                 <a href="#booking" class="px-8 py-3.5 rounded-full glass-btn-primary font-semibold tracking-widest transition-all text-center uppercase text-xs">
-                    Get on the list
+                    Send Inquiry
                 </a>
-                <a href="#gallery" class="px-8 py-3.5 rounded-full glass hover:bg-white/15 text-white font-medium tracking-widest transition-all text-center uppercase text-xs">
-                    Visuals
+                <a href="#gallery" class="px-8 py-3.5 rounded-full glass hover:border-[#d4af37]/60 hover:bg-[#0a2b22]/60 text-[#f3e5ab] font-medium tracking-widest transition-all text-center uppercase text-xs">
+                    Gallery
                 </a>
             </div>
         </div>
     </section>
 
     <!-- About & Stats -->
-    <section id="about" class="py-20">
+    <section id="about" class="py-20 relative z-10">
         <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-6 items-stretch">
             <div class="lg:col-span-6 glass rounded-3xl p-8 md:p-10 flex flex-col justify-center space-y-4">
-                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">About</span>
-                <h2 class="text-2xl md:text-3xl font-semibold text-white leading-snug">
+                <span class="text-xs uppercase tracking-[0.25em] text-[#d4af37] font-medium">About</span>
+                <h2 class="text-2xl md:text-3xl font-semibold text-[#f7f2e4] leading-snug">
                     The sound that makes your event unforgettable.
                 </h2>
-                <p class="text-gray-300 font-light leading-relaxed text-sm md:text-base">
+                <p class="text-[#cbc5b4] font-light leading-relaxed text-sm md:text-base">
                     As a live saxophonist, I blend the energy of electronic club beats with the elegance of the saxophone. From driving house sets at beach clubs and relaxed sunset lounge vibes on rooftops to glamorous luxury events – performing live alongside DJs or as a solo act.
                 </p>
             </div>
 
             <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-5">
-                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
-                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2 hover:border-[#d4af37]/45 transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-[#d4af37]/12 border border-[#d4af37]/30 flex items-center justify-center text-[#f3e5ab] mb-1">
                         <i data-lucide="mic" class="w-5 h-5"></i>
                     </div>
-                    <p class="text-2xl font-semibold text-white">100+</p>
-                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Live Gigs</p>
+                    <p class="text-2xl font-semibold text-gold-gradient">100+</p>
+                    <p class="text-[11px] uppercase tracking-widest text-[#b8b2a1]">Live Gigs</p>
                 </div>
 
-                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
-                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2 hover:border-[#d4af37]/45 transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-[#d4af37]/12 border border-[#d4af37]/30 flex items-center justify-center text-[#f3e5ab] mb-1">
                         <i data-lucide="music" class="w-5 h-5"></i>
                     </div>
-                    <p class="text-2xl font-semibold text-white">100%</p>
-                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Live & Impro</p>
+                    <p class="text-2xl font-semibold text-gold-gradient">100%</p>
+                    <p class="text-[11px] uppercase tracking-widest text-[#b8b2a1]">Live & Impro</p>
                 </div>
 
-                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2">
-                    <div class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white mb-1">
+                <div class="glass rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-2 hover:border-[#d4af37]/45 transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-[#d4af37]/12 border border-[#d4af37]/30 flex items-center justify-center text-[#f3e5ab] mb-1">
                         <i data-lucide="globe" class="w-5 h-5"></i>
                     </div>
-                    <p class="text-2xl font-semibold text-white">DE & INT</p>
-                    <p class="text-[11px] uppercase tracking-widest text-gray-400">Berlin & Worldwide</p>
+                    <p class="text-2xl font-semibold text-gold-gradient">DE & INT</p>
+                    <p class="text-[11px] uppercase tracking-widest text-[#b8b2a1]">Berlin & Worldwide</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Services -->
-    <section id="services" class="py-20">
+    <section id="services" class="py-20 relative z-10">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center space-y-3 mb-12">
-                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Events & Sets</span>
-                <h2 class="text-3xl md:text-4xl font-semibold text-white">Tailored for every occasion</h2>
+                <span class="text-xs uppercase tracking-[0.25em] text-[#d4af37] font-medium">Events & Sets</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-[#f7f2e4]">Tailored for every occasion</h2>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
-                    <i data-lucide="disc" class="w-6 h-6 text-white mb-4"></i>
-                    <h3 class="text-lg font-semibold text-white mb-2">DJ Collabs & Clubs</h3>
-                    <p class="text-sm text-gray-400 font-light leading-relaxed">Live improvisation over House, Deep House, Afro House & Ibiza Classics.</p>
+                <div class="glass rounded-3xl p-7 hover:bg-[#092820]/65 hover:border-[#d4af37]/45 transition-all">
+                    <i data-lucide="disc" class="w-6 h-6 text-[#d4af37] mb-4"></i>
+                    <h3 class="text-lg font-semibold text-[#f7f2e4] mb-2">DJ Collabs & Clubs</h3>
+                    <p class="text-sm text-[#bfb9a8] font-light leading-relaxed">Live improvisation over House, Deep House, Afro House & Ibiza Classics.</p>
                 </div>
-                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
-                    <i data-lucide="sunset" class="w-6 h-6 text-white mb-4"></i>
-                    <h3 class="text-lg font-semibold text-white mb-2">Beach Clubs & Rooftops</h3>
-                    <p class="text-sm text-gray-400 font-light leading-relaxed">Open-air sets and sophisticated sundowner atmosphere.</p>
+                <div class="glass rounded-3xl p-7 hover:bg-[#092820]/65 hover:border-[#d4af37]/45 transition-all">
+                    <i data-lucide="sunset" class="w-6 h-6 text-[#d4af37] mb-4"></i>
+                    <h3 class="text-lg font-semibold text-[#f7f2e4] mb-2">Beach Clubs & Rooftops</h3>
+                    <p class="text-sm text-[#bfb9a8] font-light leading-relaxed">Open-air sets and sophisticated sundowner atmosphere.</p>
                 </div>
-                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
-                    <i data-lucide="gem" class="w-6 h-6 text-white mb-4"></i>
-                    <h3 class="text-lg font-semibold text-white mb-2">Corporate & Luxury</h3>
-                    <p class="text-sm text-gray-400 font-light leading-relaxed">Galas, brand launches, exclusive trade shows & corporate events.</p>
+                <div class="glass rounded-3xl p-7 hover:bg-[#092820]/65 hover:border-[#d4af37]/45 transition-all">
+                    <i data-lucide="gem" class="w-6 h-6 text-[#d4af37] mb-4"></i>
+                    <h3 class="text-lg font-semibold text-[#f7f2e4] mb-2">Corporate & Luxury</h3>
+                    <p class="text-sm text-[#bfb9a8] font-light leading-relaxed">Galas, brand launches, exclusive trade shows & corporate events.</p>
                 </div>
-                <div class="glass rounded-3xl p-7 hover:bg-white/[0.07] transition-all">
-                    <i data-lucide="heart" class="w-6 h-6 text-white mb-4"></i>
-                    <h3 class="text-lg font-semibold text-white mb-2">Private & Weddings</h3>
-                    <p class="text-sm text-gray-400 font-light leading-relaxed">Champagne receptions, dinner lounges, or peak-time party highlights.</p>
+                <div class="glass rounded-3xl p-7 hover:bg-[#092820]/65 hover:border-[#d4af37]/45 transition-all">
+                    <i data-lucide="heart" class="w-6 h-6 text-[#d4af37] mb-4"></i>
+                    <h3 class="text-lg font-semibold text-[#f7f2e4] mb-2">Private & Weddings</h3>
+                    <p class="text-sm text-[#bfb9a8] font-light leading-relaxed">Champagne receptions, dinner lounges, or peak-time party highlights.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Gallery -->
-    <section id="gallery" class="py-20">
+    <section id="gallery" class="py-20 relative z-10">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center space-y-3 mb-12">
-                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Gallery</span>
-                <h2 class="text-3xl md:text-4xl font-semibold text-white">Impressions</h2>
+                <span class="text-xs uppercase tracking-[0.25em] text-[#d4af37] font-medium">Gallery</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-[#f7f2e4]">Impressions</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="rounded-3xl overflow-hidden aspect-[4/5]">
+                <div class="rounded-3xl overflow-hidden aspect-[4/5] border border-[#d4af37]/25 shadow-2xl">
                     <img src="saxbymowebsite.png" alt="Live Performance" class="w-full h-full object-cover grayscale contrast-110 hover:scale-105 transition-transform duration-500">
                 </div>
-                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center">
+                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center hover:border-[#d4af37]/45 transition-colors">
                     <div class="space-y-3">
-                        <i data-lucide="instagram" class="w-8 h-8 text-white mx-auto"></i>
-                        <p class="text-white font-semibold text-lg">More on Instagram</p>
-                        <p class="text-xs text-gray-400 tracking-wider">@sax_by_mo</p>
-                        <a href="https://instagram.com" target="_blank" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:bg-white/15 text-xs uppercase tracking-widest text-white transition-all">Follow</a>
+                        <i data-lucide="instagram" class="w-8 h-8 text-[#d4af37] mx-auto"></i>
+                        <p class="text-[#f7f2e4] font-semibold text-lg">More on Instagram</p>
+                        <p class="text-xs text-[#b8b2a1] tracking-wider">@sax_by_mo</p>
+                        <a href="https://instagram.com" target="_blank" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:border-[#d4af37]/60 hover:bg-[#0a2b22]/60 text-xs uppercase tracking-widest text-[#f3e5ab] transition-all">Follow</a>
                     </div>
                 </div>
-                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center">
+                <div class="glass rounded-3xl aspect-[4/5] flex items-center justify-center p-8 text-center hover:border-[#d4af37]/45 transition-colors">
                     <div class="space-y-3">
-                        <i data-lucide="sparkles" class="w-8 h-8 text-white mx-auto"></i>
-                        <p class="text-white font-semibold text-lg">DJ Collabs & Events</p>
-                        <p class="text-xs text-gray-400 tracking-wider">Berlin & International</p>
-                        <a href="#booking" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:bg-white/15 text-xs uppercase tracking-widest text-white transition-all">Inquire</a>
+                        <i data-lucide="sparkles" class="w-8 h-8 text-[#d4af37] mx-auto"></i>
+                        <p class="text-[#f7f2e4] font-semibold text-lg">DJ Collabs & Events</p>
+                        <p class="text-xs text-[#b8b2a1] tracking-wider">Berlin & International</p>
+                        <a href="#booking" class="inline-block mt-2 px-5 py-2 rounded-full glass hover:border-[#d4af37]/60 hover:bg-[#0a2b22]/60 text-xs uppercase tracking-widest text-[#f3e5ab] transition-all">Inquire</a>
                     </div>
                 </div>
             </div>
@@ -288,34 +320,34 @@
     </section>
 
     <!-- Booking / Inquiry -->
-    <section id="booking" class="py-20">
+    <section id="booking" class="py-20 relative z-10">
         <div class="max-w-3xl mx-auto px-6">
             <div class="text-center space-y-3 mb-10">
-                <span class="text-xs uppercase tracking-[0.25em] text-gray-400 font-medium">Booking & Contact</span>
-                <h2 class="text-3xl md:text-4xl font-semibold text-white">Let's plan your event</h2>
-                <p class="text-gray-400 font-light text-sm md:text-base">Non-binding inquiry for bookings, DJ collabs, or private celebrations.</p>
+                <span class="text-xs uppercase tracking-[0.25em] text-[#d4af37] font-medium">Booking & Contact</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-[#f7f2e4]">Let's plan your event</h2>
+                <p class="text-[#bfb9a8] font-light text-sm md:text-base">Non-binding inquiry for bookings, DJ collabs, or private celebrations.</p>
             </div>
 
             <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="glass rounded-3xl p-8 md:p-10 space-y-5">
                 <div class="grid md:grid-cols-2 gap-5">
                     <div>
-                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Your Name *</label>
-                        <input type="text" name="name" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="John Doe">
+                        <label class="block text-[11px] uppercase tracking-widest text-[#e0d6b8] mb-2">Your Name *</label>
+                        <input type="text" name="name" required class="w-full bg-[#04120e]/60 border border-[#d4af37]/25 focus:border-[#d4af37] rounded-xl px-4 py-3 text-[#f7f2e4] placeholder-[#7f8c86] outline-none transition-colors" placeholder="John Doe">
                     </div>
                     <div>
-                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Email *</label>
-                        <input type="email" name="email" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="name@example.com">
+                        <label class="block text-[11px] uppercase tracking-widest text-[#e0d6b8] mb-2">Email *</label>
+                        <input type="email" name="email" required class="w-full bg-[#04120e]/60 border border-[#d4af37]/25 focus:border-[#d4af37] rounded-xl px-4 py-3 text-[#f7f2e4] placeholder-[#7f8c86] outline-none transition-colors" placeholder="name@example.com">
                     </div>
                 </div>
 
                 <div class="grid md:grid-cols-2 gap-5">
                     <div>
-                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Event Date</label>
-                        <input type="date" name="date" class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors">
+                        <label class="block text-[11px] uppercase tracking-widest text-[#e0d6b8] mb-2">Event Date</label>
+                        <input type="date" name="date" class="w-full bg-[#04120e]/60 border border-[#d4af37]/25 focus:border-[#d4af37] rounded-xl px-4 py-3 text-[#f7f2e4] outline-none transition-colors">
                     </div>
                     <div>
-                        <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Event Type *</label>
-                        <select name="event_type" required class="w-full bg-[#13151c] border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors">
+                        <label class="block text-[11px] uppercase tracking-widest text-[#e0d6b8] mb-2">Event Type *</label>
+                        <select name="event_type" required class="w-full bg-[#061c16] border border-[#d4af37]/25 focus:border-[#d4af37] rounded-xl px-4 py-3 text-[#f7f2e4] outline-none transition-colors">
                             <option value="" disabled selected>Please select...</option>
                             <option value="DJ Collab / Club">DJ Collab / Club</option>
                             <option value="Beach Club / Rooftop">Beach Club / Rooftop</option>
@@ -327,8 +359,8 @@
                 </div>
 
                 <div>
-                    <label class="block text-[11px] uppercase tracking-widest text-gray-300 mb-2">Message / Details *</label>
-                    <textarea name="message" rows="4" required class="w-full bg-white/5 border border-white/15 focus:border-white/40 rounded-xl px-4 py-3 text-white outline-none transition-colors" placeholder="Location, time, music preferences..."></textarea>
+                    <label class="block text-[11px] uppercase tracking-widest text-[#e0d6b8] mb-2">Message / Details *</label>
+                    <textarea name="message" rows="4" required class="w-full bg-[#04120e]/60 border border-[#d4af37]/25 focus:border-[#d4af37] rounded-xl px-4 py-3 text-[#f7f2e4] placeholder-[#7f8c86] outline-none transition-colors" placeholder="Location, time, music preferences..."></textarea>
                 </div>
 
                 <button type="submit" class="w-full py-4 rounded-full glass-btn-primary font-semibold uppercase tracking-widest text-xs transition-all">
@@ -339,16 +371,16 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 px-6 border-t border-white/10 mt-10">
+    <footer class="py-12 px-6 border-t border-[#d4af37]/20 mt-10 relative z-10">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
             <img src="logo.png" alt="Sax by mo" class="h-10 w-auto object-contain logo-glow">
-            <div class="flex space-x-6 text-xs uppercase tracking-widest text-gray-400">
-                <a href="#about" class="hover:text-white transition-colors">About</a>
-                <a href="#services" class="hover:text-white transition-colors">Events</a>
-                <a href="#gallery" class="hover:text-white transition-colors">Gallery</a>
-                <a href="#booking" class="hover:text-white transition-colors">Booking</a>
+            <div class="flex space-x-6 text-xs uppercase tracking-widest text-[#c2bba8]">
+                <a href="#about" class="hover:text-[#f3e5ab] transition-colors">About</a>
+                <a href="#services" class="hover:text-[#f3e5ab] transition-colors">Events</a>
+                <a href="#gallery" class="hover:text-[#f3e5ab] transition-colors">Gallery</a>
+                <a href="#booking" class="hover:text-[#f3e5ab] transition-colors">Booking</a>
             </div>
-            <p class="text-xs text-gray-500">© 2026 • Berlin</p>
+            <p class="text-xs text-[#8f9993]">© 2026 • Berlin & International</p>
         </div>
     </footer>
 
