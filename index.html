@@ -53,6 +53,13 @@
             border: 1px solid rgba(255, 255, 255, 0.11);
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.12);
         }
+        .glass-dark {
+            background: rgba(4, 19, 16, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.32);
+        }
         .glass-nav {
             background: rgba(4, 19, 16, 0.65);
             backdrop-filter: blur(24px);
@@ -216,8 +223,8 @@
         </div>
     </section>
 
-    <!-- About & Stats (Bento Style) -->
-    <section id="about" class="py-24 relative z-10 reveal">
+    <!-- About & Stats (Solid Dark Green) -->
+    <section id="about" class="py-24 relative z-10 reveal bg-[#061f19] border-y border-[#e8b94c]/15">
         <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-6 items-stretch">
             <div class="lg:col-span-7 glass rounded-[2rem] p-9 md:p-12 flex flex-col justify-center space-y-5">
                 <span class="text-xs uppercase tracking-[0.28em] text-[#ff9aa8] font-medium">About</span>
@@ -253,40 +260,40 @@
         </div>
     </section>
 
-    <!-- Services -->
-    <section id="services" class="py-24 relative z-10 reveal">
+    <!-- Services (Solid Gold) -->
+    <section id="services" class="py-24 relative z-10 reveal bg-[#c89d3c] text-[#051612]">
         <div class="max-w-6xl mx-auto px-6">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
                 <div class="space-y-2">
-                    <span class="text-xs uppercase tracking-[0.28em] text-[#5eead4] font-medium">Events & Sets</span>
-                    <h2 class="text-3xl md:text-4xl font-semibold text-[#fff9eb] tracking-tight">Tailored for every occasion</h2>
+                    <span class="text-xs uppercase tracking-[0.28em] text-[#051612]/75 font-semibold">Events & Sets</span>
+                    <h2 class="text-3xl md:text-4xl font-semibold text-[#051612] tracking-tight">Tailored for every occasion</h2>
                 </div>
-                <p class="text-sm text-[#c2ccc8] font-light max-w-sm">Seamless live improvisation designed around your crowd and atmosphere.</p>
+                <p class="text-sm text-[#051612]/85 font-normal max-w-sm">Seamless live improvisation designed around your crowd and atmosphere.</p>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="glass rounded-[2rem] p-7 hover:bg-[#0b332d]/65 hover:border-[#ff9aa8]/50 transition-all">
+                <div class="glass-dark rounded-[2rem] p-7 text-[#f1ede2] hover:bg-[#041310]/85 transition-all">
                     <div class="w-10 h-10 rounded-xl bg-[#ff8a9b]/15 flex items-center justify-center text-[#ff9aa8] mb-5">
                         <i data-lucide="disc" class="w-5 h-5"></i>
                     </div>
                     <h3 class="text-lg font-semibold text-[#fff9eb] mb-2">DJ Collabs & Clubs</h3>
                     <p class="text-sm text-[#c9c3b4] font-light leading-relaxed">House, Deep House, Afro House & Ibiza Classics live alongside your DJ.</p>
                 </div>
-                <div class="glass rounded-[2rem] p-7 hover:bg-[#0b332d]/65 hover:border-[#e8b94c]/50 transition-all">
-                    <div class="w-10 h-10 rounded-xl bg-[#e8b94c]/15 flex items-center justify-center text-[#fff3c4] mb-5">
+                <div class="glass-dark rounded-[2rem] p-7 text-[#f1ede2] hover:bg-[#041310]/85 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-[#e8b94c]/20 flex items-center justify-center text-[#fff3c4] mb-5">
                         <i data-lucide="sunset" class="w-5 h-5"></i>
                     </div>
                     <h3 class="text-lg font-semibold text-[#fff9eb] mb-2">Beach Clubs & Rooftops</h3>
                     <p class="text-sm text-[#c9c3b4] font-light leading-relaxed">Open-air energy and sophisticated golden-hour sundowner vibes.</p>
                 </div>
-                <div class="glass rounded-[2rem] p-7 hover:bg-[#0b332d]/65 hover:border-[#5eead4]/50 transition-all">
+                <div class="glass-dark rounded-[2rem] p-7 text-[#f1ede2] hover:bg-[#041310]/85 transition-all">
                     <div class="w-10 h-10 rounded-xl bg-[#2dd4bf]/15 flex items-center justify-center text-[#5eead4] mb-5">
                         <i data-lucide="gem" class="w-5 h-5"></i>
                     </div>
                     <h3 class="text-lg font-semibold text-[#fff9eb] mb-2">Corporate & Luxury</h3>
                     <p class="text-sm text-[#c9c3b4] font-light leading-relaxed">Galas, brand launches, exclusive trade shows & high-end dinners.</p>
                 </div>
-                <div class="glass rounded-[2rem] p-7 hover:bg-[#0b332d]/65 hover:border-[#ff9aa8]/50 transition-all">
+                <div class="glass-dark rounded-[2rem] p-7 text-[#f1ede2] hover:bg-[#041310]/85 transition-all">
                     <div class="w-10 h-10 rounded-xl bg-[#ff8a9b]/15 flex items-center justify-center text-[#ff9aa8] mb-5">
                         <i data-lucide="heart" class="w-5 h-5"></i>
                     </div>
@@ -297,8 +304,8 @@
         </div>
     </section>
 
-    <!-- The Archive / Gallery -->
-    <section id="gallery" class="py-24 relative z-10 reveal">
+    <!-- The Archive / Gallery (Solid Dark Green) -->
+    <section id="gallery" class="py-24 relative z-10 reveal bg-[#061f19] border-y border-[#e8b94c]/15">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center space-y-3 mb-12">
                 <span class="text-xs uppercase tracking-[0.28em] text-[#e8b94c] font-medium">The Archive</span>
@@ -337,35 +344,35 @@
         </div>
     </section>
 
-    <!-- Booking / Inquiry -->
-    <section id="booking" class="py-24 relative z-10 reveal">
+    <!-- Booking / Inquiry (Contrast Deep Lagoon / Teal) -->
+    <section id="booking" class="py-24 relative z-10 reveal bg-[#0c353a] border-b border-[#5eead4]/20">
         <div class="max-w-3xl mx-auto px-6">
             <div class="text-center space-y-3 mb-10">
-                <span class="text-xs uppercase tracking-[0.28em] text-[#ff9aa8] font-medium">Private Booking</span>
+                <span class="text-xs uppercase tracking-[0.28em] text-[#ffd1d8] font-medium">Private Booking</span>
                 <h2 class="text-3xl md:text-4xl font-semibold text-[#fff9eb] tracking-tight">Reserve a Date</h2>
-                <p class="text-[#c9c3b4] font-light text-sm md:text-base">Non-binding inquiry for luxury events, DJ collabs, or private celebrations.</p>
+                <p class="text-[#d7ecea] font-light text-sm md:text-base">Non-binding inquiry for luxury events, DJ collabs, or private celebrations.</p>
             </div>
 
-            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="glass rounded-[2rem] p-8 md:p-11 space-y-6">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="glass-dark rounded-[2rem] p-8 md:p-11 space-y-6">
                 <div class="grid md:grid-cols-2 gap-5">
                     <div>
                         <label class="block text-[11px] uppercase tracking-widest text-[#f3e5ab] mb-2">Your Name *</label>
-                        <input type="text" name="name" required class="w-full bg-[#041310]/70 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#7d918b] outline-none transition-colors" placeholder="John Doe">
+                        <input type="text" name="name" required class="w-full bg-[#062024]/80 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#89a5a2] outline-none transition-colors" placeholder="John Doe">
                     </div>
                     <div>
                         <label class="block text-[11px] uppercase tracking-widest text-[#f3e5ab] mb-2">Email *</label>
-                        <input type="email" name="email" required class="w-full bg-[#041310]/70 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#7d918b] outline-none transition-colors" placeholder="name@example.com">
+                        <input type="email" name="email" required class="w-full bg-[#062024]/80 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#89a5a2] outline-none transition-colors" placeholder="name@example.com">
                     </div>
                 </div>
 
                 <div class="grid md:grid-cols-2 gap-5">
                     <div>
                         <label class="block text-[11px] uppercase tracking-widest text-[#f3e5ab] mb-2">Event Date</label>
-                        <input type="date" name="date" class="w-full bg-[#041310]/70 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] outline-none transition-colors">
+                        <input type="date" name="date" class="w-full bg-[#062024]/80 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] outline-none transition-colors">
                     </div>
                     <div>
                         <label class="block text-[11px] uppercase tracking-widest text-[#f3e5ab] mb-2">Event Type *</label>
-                        <select name="event_type" required class="w-full bg-[#07211d] border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] outline-none transition-colors">
+                        <select name="event_type" required class="w-full bg-[#062024] border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] outline-none transition-colors">
                             <option value="" disabled selected>Please select...</option>
                             <option value="DJ Collab / Club">DJ Collab / Club</option>
                             <option value="Beach Club / Rooftop">Beach Club / Rooftop</option>
@@ -378,7 +385,7 @@
 
                 <div>
                     <label class="block text-[11px] uppercase tracking-widest text-[#f3e5ab] mb-2">Message / Details *</label>
-                    <textarea name="message" rows="4" required class="w-full bg-[#041310]/70 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#7d918b] outline-none transition-colors" placeholder="Location, time, music preferences..."></textarea>
+                    <textarea name="message" rows="4" required class="w-full bg-[#062024]/80 border border-white/15 focus:border-[#5eead4] rounded-2xl px-4 py-3.5 text-[#fff9eb] placeholder-[#89a5a2] outline-none transition-colors" placeholder="Location, time, music preferences..."></textarea>
                 </div>
 
                 <button type="submit" class="w-full py-4 rounded-full glass-btn-primary font-semibold uppercase tracking-[0.2em] text-xs">
@@ -389,7 +396,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 px-6 border-t border-white/10 mt-10 relative z-10">
+    <footer class="py-12 px-6 border-t border-white/10 relative z-10 bg-[#041310]">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
             <img src="logo.png" alt="Sax by mo" class="h-9 w-auto object-contain bg-transparent">
             <div class="flex space-x-6 text-xs uppercase tracking-widest text-[#c9c3b4]">
