@@ -304,42 +304,47 @@
         </div>
     </section>
 
-    <!-- The Archive / Gallery (Solid Dark Green) -->
+<!-- The Archive / Gallery (Bento Collage) -->
     <section id="gallery" class="py-24 relative z-10 reveal bg-[#061f19] border-y border-[#e8b94c]/15">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center space-y-3 mb-12">
-                <span class="text-xs uppercase tracking-[0.28em] text-[#e8b94c] font-medium">Snapshots</span>
+                <span class="text-xs uppercase tracking-[0.28em] text-[#e8b94c] font-medium">The Archive</span>
                 <h2 class="text-3xl md:text-4xl font-semibold text-[#fff9eb] tracking-tight">Selected Moments</h2>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="rounded-[2rem] overflow-hidden aspect-[4/5] border border-white/15 shadow-2xl">
-                    <img src="saxbymowebsite.jpeg" alt="Live Performance" class="w-full h-full object-cover saturate-[1.08] contrast-105 hover:scale-105 transition-transform duration-700">
+            <!-- 3-Image Collage Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6">
+                <!-- Bild 1: Großes Hauptbild links (nimmt 7 Spalten ein) -->
+                <div class="md:col-span-7 group relative rounded-[2rem] overflow-hidden aspect-[4/5] md:aspect-auto md:min-h-[540px] border border-white/15 shadow-2xl">
+                    <img src="bild1.jpg" alt="Sax by mo Live Performance"
+                         class="w-full h-full object-cover saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 </div>
-                <div class="glass rounded-[2rem] aspect-[4/5] flex items-center justify-center p-8 text-center hover:border-[#ff9aa8]/50 transition-colors">
-                    <div class="space-y-4">
-                        <div class="w-14 h-14 rounded-2xl bg-[#ff8a9b]/15 border border-[#ff8a9b]/30 flex items-center justify-center text-[#ff9aa8] mx-auto">
-                            <i data-lucide="instagram" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-[#fff9eb] font-semibold text-lg">More on Instagram</p>
-                            <p class="text-xs text-[#c9c3b4] tracking-wider mt-1">@saxbymo</p>
-                        </div>
-                        <a href="https://instagram.com" target="_blank" class="inline-block px-6 py-2.5 rounded-full glass hover:border-[#ff9aa8]/70 hover:bg-[#ff8a9b]/15 text-xs uppercase tracking-widest text-[#fff3c4] transition-all">Follow</a>
+
+                <!-- Rechte Spalte: 2 gestapelte Bilder (nimmt 5 Spalten ein) -->
+                <div class="md:col-span-5 flex flex-col gap-5 md:gap-6">
+                    <!-- Bild 2: Oben rechts -->
+                    <div class="group relative flex-1 rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-auto border border-white/15 shadow-2xl">
+                        <img src="bild2.jpg" alt="Sax by mo Beach Club Vibe"
+                             class="w-full h-full object-cover saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+
+                    <!-- Bild 3: Unten rechts -->
+                    <div class="group relative flex-1 rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-auto border border-white/15 shadow-2xl">
+                        <img src="bild3.jpg" alt="Sax by mo Event Highlight"
+                             class="w-full h-full object-cover saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                     </div>
                 </div>
-                <div class="glass rounded-[2rem] aspect-[4/5] flex items-center justify-center p-8 text-center hover:border-[#5eead4]/50 transition-colors">
-                    <div class="space-y-4">
-                        <div class="w-14 h-14 rounded-2xl bg-[#2dd4bf]/15 border border-[#2dd4bf]/30 flex items-center justify-center text-[#5eead4] mx-auto">
-                            <i data-lucide="sparkles" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-[#fff9eb] font-semibold text-lg">DJ Collabs & Events</p>
-                            <p class="text-xs text-[#c9c3b4] tracking-wider mt-1">Berlin & International</p>
-                        </div>
-                        <a href="#booking" class="inline-block px-6 py-2.5 rounded-full glass hover:border-[#5eead4]/70 hover:bg-[#2dd4bf]/15 text-xs uppercase tracking-widest text-[#fff3c4] transition-all">Inquire</a>
-                    </div>
-                </div>
+            </div>
+
+            <!-- Dezenter Instagram-Hinweis unter der Collage -->
+            <div class="text-center mt-10">
+                <a href="https://instagram.com" target="_blank" class="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full glass hover:border-[#ff9aa8]/70 hover:bg-[#ff8a9b]/15 text-xs uppercase tracking-widest text-[#fff3c4] transition-all">
+                    <i data-lucide="instagram" class="w-4 h-4 text-[#ff9aa8]"></i>
+                    <span>More moments @sax_by_mo</span>
+                </a>
             </div>
         </div>
     </section>
