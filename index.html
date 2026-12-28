@@ -304,7 +304,7 @@
         </div>
     </section>
 
-    <!-- The Archive / Gallery (Compact 16:9 Collage) -->
+ <!-- The Archive / Gallery (Interactive 4x3 B&W -> Color Hover Collage) -->
     <section id="gallery" class="py-16 md:py-20 relative z-10 reveal bg-[#061f19] border-y border-[#e8b94c]/15">
         <div class="max-w-5xl mx-auto px-6">
             <div class="text-center space-y-2 mb-8">
@@ -312,38 +312,37 @@
                 <h2 class="text-2xl md:text-3xl font-semibold text-[#fff9eb] tracking-tight">Selected Moments</h2>
             </div>
 
-            <!-- 16:9 Collage Container -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:aspect-[16/9]">
-                <!-- Bild 1: Links (größeres Hauptbild) -->
-                <div class="md:col-span-7 group relative rounded-[1.5rem] overflow-hidden aspect-[16/10] md:aspect-auto border border-white/15 shadow-2xl">
-                    <img src="bild1.jpg" alt="Sax by mo Live Performance"
-                         class="w-full h-full object-cover object-top saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                </div>
+            <!-- 16:9 Container mit 1 Bild als Schwarz-Weiß-Basis + 4x3 Hover-Raster -->
+            <div class="relative w-full aspect-[16/9] rounded-[1.5rem] overflow-hidden border border-white/15 shadow-2xl">
+                <!-- 1. Basis-Bild in Schwarz-Weiß -->
+                <img src="collage.jpg" alt="Sax by mo Moments"
+                     class="w-full h-full object-cover grayscale contrast-110 brightness-95 select-none pointer-events-none">
 
-                <!-- Rechte Spalte: 2 gestapelte Bilder -->
-                <div class="md:col-span-5 grid grid-cols-2 md:grid-cols-1 md:grid-rows-2 gap-4">
-                    <!-- Bild 2: Oben rechts -->
-                    <div class="group relative rounded-[1.5rem] overflow-hidden aspect-[4/3] md:aspect-auto border border-white/15 shadow-2xl">
-                        <img src="bild2.jpg" alt="Sax by mo Beach Club Vibe"
-                             class="w-full h-full object-cover object-top saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    </div>
-
-                    <!-- Bild 3: Unten rechts -->
-                    <div class="group relative rounded-[1.5rem] overflow-hidden aspect-[4/3] md:aspect-auto border border-white/15 shadow-2xl">
-                        <img src="bild3.jpg" alt="Sax by mo Event Highlight"
-                             class="w-full h-full object-cover object-top saturate-[1.08] contrast-105 group-hover:scale-105 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#041310]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    </div>
+                <!-- 2. Unsichtbares 4x3-Raster für die farbigen Hover-Ausschnitte -->
+                <div class="absolute inset-0 grid grid-cols-4 grid-rows-3">
+                    <!-- Zeile 1 -->
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 0% 0%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 33.333% 0%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 66.666% 0%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 100% 0%;"></div>
+                    <!-- Zeile 2 -->
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 0% 50%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 33.333% 50%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 66.666% 50%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 100% 50%;"></div>
+                    <!-- Zeile 3 -->
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 0% 100%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 33.333% 100%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 66.666% 100%;"></div>
+                    <div class="tile" style="background-image: url('collage.jpg'); background-position: 100% 100%;"></div>
                 </div>
             </div>
 
             <!-- Dezenter Instagram-Hinweis -->
             <div class="text-center mt-8">
-                <a href="https://www.instagram.com/saxbymo/" target="_blank" class="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full glass hover:border-[#ff9aa8]/70 hover:bg-[#ff8a9b]/15 text-xs uppercase tracking-widest text-[#fff3c4] transition-all">
+                <a href="https://instagram.com" target="_blank" class="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full glass hover:border-[#ff9aa8]/70 hover:bg-[#ff8a9b]/15 text-xs uppercase tracking-widest text-[#fff3c4] transition-all">
                     <i data-lucide="instagram" class="w-4 h-4 text-[#ff9aa8]"></i>
-                    <span>More moments @saxbymo</span>
+                    <span>More moments @sax_by_mo</span>
                 </a>
             </div>
         </div>
